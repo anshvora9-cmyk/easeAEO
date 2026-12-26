@@ -1,4 +1,4 @@
-# ease-aeo-audit
+# easeAEO
 
 A free check of whether a website can be read and cited by AI answer engines such as ChatGPT, Gemini, Perplexity and Google's AI answers.
 
