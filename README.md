@@ -32,7 +32,7 @@ Each check returns pass, partial or fail with the evidence. Fix the fails first.
 
 ## Want it fixed for you?
 
-ease is a done-for-you AI visibility service for professional services firms. Run the free scan at https://www.ease-ai.co.uk.
+ease is a done-for-you AI visibility service for professional services firms. Run the free scan at https://ease-ai.co.uk.
 
 ease is a trading name of Allheart Ltd, company number 17507374.
 
