@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
-UA = "ease-aeo-audit/1.0 (+https://www.ease-ai.co.uk)"
+UA = "easeAEO/1.0 (+https://ease-ai.co.uk)"
 TIMEOUT = 15
 
 # Crawlers that read the web for AI answers.
